@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+
+# distributions
+dist/
+build/
+*.egg-info/
+
+# logs
+.pytest_cache/
+.mypy_cache/

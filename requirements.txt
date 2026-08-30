@@ -1,0 +1,4 @@
+SpeechRecognition>=3.8.1
+pydub>=0.25.1
+# Optional: install pocketsphinx for offline recognition
+# pocketsphinx>=0.1.15
